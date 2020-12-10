@@ -1,5 +1,5 @@
 ## Notes
-- Current python code is compatible with Python2. It is explicitly accompanied by python2 when running.
+- Current python code is only compatible with Python2. It is explicitly accompanied by python2 when running.
 
 ## Usage
 ```python
