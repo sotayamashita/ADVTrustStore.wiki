@@ -14,7 +14,7 @@
     <p><img width="200" alt="Screen Shot 2020-12-11 at 13 32 21" src="https://user-images.githubusercontent.com/1587053/101862831-6769b680-3bb6-11eb-9d84-d16fbc57def4.png"><img width="200" alt="Screen Shot 2020-12-11 at 13 32 27" src="https://user-images.githubusercontent.com/1587053/101862845-6afd3d80-3bb6-11eb-858d-cf64fceaa31f.png"></p>
 1. Install a certificate on all available simulators
     ```
-    python2 iosCertTrustManager.py ~/path/to/certificate
+    python2 iosCertTrustManager.py ~/.mitmproxy/mitmproxy-ca-cert.cer
     ```
 1. Open `http://mitm.it/` on iOS simulator to make sure that traffic is passing through mitmproxy
 1. Net surfing 🏄 
