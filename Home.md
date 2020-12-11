@@ -8,8 +8,8 @@
    $ cd ADVTrustStore
    ```
 1. Install mitmproxy. Easiest way:`brew install mitmproxy`
-1. Make sure you have certificates under `~/.mitmproxy/`
 1. Run `mitmproxy`
+1. Make sure you have certificates under `~/.mitmproxy/`
 1. Configure Network on macOS preference 
     <p><img width="200" alt="Screen Shot 2020-12-11 at 13 32 21" src="https://user-images.githubusercontent.com/1587053/101862831-6769b680-3bb6-11eb-9d84-d16fbc57def4.png"><img width="200" alt="Screen Shot 2020-12-11 at 13 32 27" src="https://user-images.githubusercontent.com/1587053/101862845-6afd3d80-3bb6-11eb-858d-cf64fceaa31f.png"></p>
 1. Install a certificate on all available simulators
