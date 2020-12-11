@@ -12,7 +12,7 @@
     python2 iosCertTrustManager.py ~/path/to/certificate
     ```
 1. Open `http://mitm.it/` on iOS simulator to make sure that traffic is passing through mitmproxy
-1. Net surfing
+1. Net surfing 🏄 
 
 ## References
 - https://github.com/ADVTOOLS/ADVTrustStore/issues/12#issuecomment-564846214
