@@ -6,8 +6,7 @@
 1. Make sure you have certificates under `~/.mitmproxy/`
 1. Run `mitmproxy`
 1. Configure Network on macOS preference 
-    <img width="200" alt="Screen Shot 2020-12-11 at 13 32 21" src="https://user-images.githubusercontent.com/1587053/101862326-6c7a3600-3bb5-11eb-91f9-3e31b366bd54.png">
-    <img width="200" alt="Screen Shot 2020-12-11 at 13 32 27" src="https://user-images.githubusercontent.com/1587053/101862328-6e43f980-3bb5-11eb-8adc-704e27aa50ce.png">
+    <p><img width="200" alt="Screen Shot 2020-12-11 at 13 32 21" src="https://user-images.githubusercontent.com/1587053/101862831-6769b680-3bb6-11eb-9d84-d16fbc57def4.png"><img width="200" alt="Screen Shot 2020-12-11 at 13 32 27" src="https://user-images.githubusercontent.com/1587053/101862845-6afd3d80-3bb6-11eb-858d-cf64fceaa31f.png"></p>
 1. Install a certificate on all available simulators
     ```
     python2 iosCertTrustManager.py ~/path/to/certificate
