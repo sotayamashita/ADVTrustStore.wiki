@@ -2,6 +2,11 @@
 - Current python code is only compatible with Python2. It is explicitly accompanied by python2 when running.
 
 ## Usage
+1. Clone repository
+   ```bash
+   $ git clone git@github.com:sotayamashita/ADVTrustStore.git
+   $ cd ADVTrustStore
+   ```
 1. Install mitmproxy. Easiest way:`brew install mitmproxy`
 1. Make sure you have certificates under `~/.mitmproxy/`
 1. Run `mitmproxy`
